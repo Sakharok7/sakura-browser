@@ -24,3 +24,5 @@ No installation required. The release archive is audited for personal data and s
 ## License
 
 This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
+
+> Built as a vibe-coded hobby project with AI assistance.
