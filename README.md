@@ -37,3 +37,10 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
   <img src="./screenshots/midnight-theme.png" width="48%" alt="Midnight Theme" />
   <img src="./screenshots/aurora-theme.png" width="48%" alt="Aurora Theme" />
 </p>
+
+## System Requirements
+
+- **OS:** Windows 10 / Windows 11 (64-bit, x64)
+- **Memory:** 4 GB RAM minimum (8 GB+ recommended)
+- **Storage:** ~500 MB free space after extraction (plus space for cache and profile data)
+- **Note:** Windows SmartScreen may warn on first launch because the portable binary is unsigned.
