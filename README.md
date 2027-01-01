@@ -1,5 +1,7 @@
 # Sakura Browser
 
+> Built as a vibe-coded hobby project with AI assistance.
+
 Lightweight desktop browser built with **Electron**, **Vite**, and **TypeScript**, designed in a **Sakura Glassmorphism** style with minimal idle CPU/GPU load.
 
 ## Features
@@ -25,4 +27,13 @@ No installation required. The release archive is audited for personal data and s
 
 This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
 
-> Built as a vibe-coded hobby project with AI assistance.
+## Screenshots
+
+<p align="center">
+  <img src="./screenshots/sakura-theme.png" width="48%" alt="Sakura Theme" />
+  <img src="./screenshots/twilight-theme.png" width="48%" alt="Twilight Theme" />
+</p>
+<p align="center">
+  <img src="./screenshots/midnight-theme.png" width="48%" alt="Midnight Theme" />
+  <img src="./screenshots/aurora-theme.png" width="48%" alt="Aurora Theme" />
+</p>
